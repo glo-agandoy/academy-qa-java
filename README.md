@@ -34,7 +34,6 @@ Crea un programa que reciba **dos arrays de enteros** y un booleano, y devuelva 
 
 - Si el booleano es `true` → devuelve los elementos **comunes** de ambos arrays.  
 - Si el booleano es `false` → devuelve los elementos **no comunes**.  
-- No se pueden usar métodos automáticos de Java como `retainAll()` o `containsAll()` para resolverlo.
 
 **Objetivo:**
 - Aprender a recorrer **arrays** y comparar elementos manualmente.
